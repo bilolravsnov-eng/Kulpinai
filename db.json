@@ -1,0 +1,187 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": {
+        "uz": "Premium qulupnay",
+        "ru": "Премиальная клубника",
+        "en": "Premium Strawberry"
+      },
+      "description": {
+        "uz": "Savatdagi yirik, sersuv mevalar.",
+        "ru": "Крупные сочные ягоды в корзине.",
+        "en": "Large juicy berries in a wicker basket."
+      },
+      "price": 65000,
+      "image": "/images/1.jpg",
+      "category": "fresh",
+      "unit": "kg",
+      "stock": true
+    },
+    {
+      "id": "2",
+      "name": {
+        "uz": "Albion qulupnay",
+        "ru": "Клубника Альбион",
+        "en": "Albion Strawberry"
+      },
+      "description": {
+        "uz": "Xushbo‘y, zich va shirin.",
+        "ru": "Ароматные, плотные и сладкие ягоды.",
+        "en": "Aromatic, firm and sweet."
+      },
+      "price": 55000,
+      "image": "/images/2.jpg",
+      "category": "fresh",
+      "unit": "kg",
+      "stock": true
+    },
+    {
+      "id": "3",
+      "name": {
+        "uz": "Viktoriya qulupnay",
+        "ru": "Клубника Виктория",
+        "en": "Victoria Strawberry"
+      },
+      "description": {
+        "uz": "To‘q qizil, boy ta’mli mevalar.",
+        "ru": "Тёмно-красные ягоды с насыщенным вкусом.",
+        "en": "Deep red berries with a rich flavor."
+      },
+      "price": 50000,
+      "image": "/images/3.jpg",
+      "category": "fresh",
+      "unit": "kg",
+      "stock": true
+    },
+    {
+      "id": "4",
+      "name": {
+        "uz": "Oq qulupnay",
+        "ru": "Белая клубника",
+        "en": "White Strawberry"
+      },
+      "description": {
+        "uz": "Qizil donali, mayin ta’mli oq mevalar.",
+        "ru": "Нежные белые ягоды с красными семенами.",
+        "en": "Delicate white fruit with red seeds."
+      },
+      "price": 85000,
+      "image": "/images/4.jpg",
+      "category": "fresh",
+      "unit": "kg",
+      "stock": true
+    },
+    {
+      "id": "5",
+      "name": {
+        "uz": "Bog‘ qulupnayi",
+        "ru": "Садовая клубника",
+        "en": "Garden Strawberry"
+      },
+      "description": {
+        "uz": "Yengil nordon, yoz ta’mli.",
+        "ru": "Летний вкус с лёгкой кислинкой.",
+        "en": "A summery berry with a little tang."
+      },
+      "price": 40000,
+      "image": "/images/5.jpg",
+      "category": "fresh",
+      "unit": "kg",
+      "stock": true
+    },
+    {
+      "id": "6",
+      "name": {
+        "uz": "Muzlatilgan qulupnay",
+        "ru": "Замороженная клубника",
+        "en": "Frozen Strawberry"
+      },
+      "description": {
+        "uz": "Smuzilar uchun butun mevalar.",
+        "ru": "Целые ягоды для смузи.",
+        "en": "Whole frozen berries for smoothies."
+      },
+      "price": 35000,
+      "image": "/images/6.jpg",
+      "category": "frozen",
+      "unit": "kg",
+      "stock": true
+    },
+    {
+      "id": "7",
+      "name": {
+        "uz": "Gigant qulupnay",
+        "ru": "Гигантская клубника",
+        "en": "Giant Strawberry"
+      },
+      "description": {
+        "uz": "Juda yirik, pishgan mevalar.",
+        "ru": "Особенно крупные спелые ягоды.",
+        "en": "Extra large ripe berries."
+      },
+      "price": 75000,
+      "image": "/images/7.jpg",
+      "category": "fresh",
+      "unit": "kg",
+      "stock": true
+    },
+    {
+      "id": "8",
+      "name": {
+        "uz": "Mayda shirin qulupnay",
+        "ru": "Мелкая сладкая клубника",
+        "en": "Sweet Mini Strawberry"
+      },
+      "description": {
+        "uz": "Desertlar uchun mitti mevalar.",
+        "ru": "Маленькие сладкие ягоды для десертов.",
+        "en": "Tiny sweet berries for desserts."
+      },
+      "price": 45000,
+      "image": "/images/8.jpg",
+      "category": "fresh",
+      "unit": "kg",
+      "stock": true
+    },
+    {
+      "id": "9",
+      "name": {
+        "uz": "Shokoladli qulupnay",
+        "ru": "Клубника в шоколаде",
+        "en": "Chocolate-covered Strawberry"
+      },
+      "description": {
+        "uz": "Nafis qutida shokolad bilan qoplangan mevalar.",
+        "ru": "Ягоды в шоколаде в подарочной коробке.",
+        "en": "Chocolate-dipped berries in a gift box."
+      },
+      "price": 95000,
+      "image": "/images/9.jpg",
+      "category": "gift",
+      "unit": "box",
+      "stock": true
+    },
+    {
+      "id": "10",
+      "name": {
+        "uz": "Sovg‘alik qulupnay",
+        "ru": "Подарочный набор клубники",
+        "en": "Strawberry Gift Box"
+      },
+      "description": {
+        "uz": "Atlas tasmali bayram savati.",
+        "ru": "Праздничная корзина с атласной лентой.",
+        "en": "A celebration basket tied with satin ribbon."
+      },
+      "price": 120000,
+      "image": "/images/10.jpg",
+      "category": "gift",
+      "unit": "box",
+      "stock": true
+    }
+  ],
+  "orders": [],
+  "reviews": [],
+  "messages": []
+}
